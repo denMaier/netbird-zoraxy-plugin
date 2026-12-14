@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.2](https://github.com/denMaier/netbird-zoraxy-plugin/compare/v0.1.1...v0.1.2) (2026-12-14)
+
+
+### Bug Fixes
+
+* **deps:** require Go 1.27.5 ([#6](https://github.com/denMaier/netbird-zoraxy-plugin/issues/6)) ([35e6ba0](https://github.com/denMaier/netbird-zoraxy-plugin/commit/35e6ba0fb00e2ea3ea0bb144a76ea7cdd09423a7))
+
 ## [0.1.1](https://github.com/denMaier/netbird-zoraxy-plugin/compare/v0.1.0...v0.1.1) (2026-11-24)
 
 
